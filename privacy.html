@@ -1,0 +1,34 @@
+<!--
+[INPUT]: 当前个人 OpenList 部署与 Google Drive 授权数据流；共享 styles.css。
+[OUTPUT]: 隐私说明静态说明，供访问者及 Google 授权配置引用。
+[POS]: OAuth 说明页站点的 privacy.html；不运行客户端、不处理授权或文件。
+[PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
+-->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私说明 · 个人云盘连接</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body><main>
+<h1>隐私说明</h1>
+<p class="intro">OpenClaw GWS · 个人 OpenList Google Drive 客户端</p>
+<p>更新日期：2026 年 10 月 8 日。本说明仅适用于主页所述的个人 Google Drive 连接器。</p>
+<h2>访问的数据与用途</h2>
+<p>连接器请求 Google Drive 访问权限，用于读取目录、文件名称、大小、修改时间和文件内容，以及执行维护者主动发起的文件上传、修改、移动和删除。授权范围包含 Drive 文件读写与删除；不请求 Google Photos 权限。</p>
+<p>Google 账号密码由 Google 的登录页面处理，本连接器不保存该密码。连接器保存 Google 返回的授权令牌和客户端配置，以便在授权有效时继续访问网盘。</p>
+<h2>存储与传输</h2>
+<p>授权令牌和网盘配置保存在维护者控制的 OpenList 服务器及其受保护的配置备份中。文件访问通过服务器转发；Mac 的挂载缓存会保存读取或待上传的文件内容。配置、缓存和诊断日志需要由维护者保护，日志可能包含文件路径或请求状态。</p>
+<p>连接 Google API 使用 HTTPS。服务器托管和配置的代理网络参与连接传输，Google 按自己的政策处理其服务上的数据。此连接器仅用于个人文件访问，不用于广告、出售 Google 用户数据或训练人工智能模型。对 Google 用户数据的使用遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>，包括其中的 Limited Use 要求。</p>
+<h2>保留、撤销与删除</h2>
+<p>令牌和配置会保留到维护者移除配置或备份；文件缓存按实际缓存设置清理。可以在 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接页面</a>撤销本应用的访问。</p>
+<p>撤销 Google 授权不会自动删除服务器配置、备份或 Mac 缓存，需要维护者另外清理。移除 OpenList 的挂载配置不会删除 Google Drive 中的文件。主动执行云盘文件删除操作时，结果由具体驱动和 Google Drive API 决定，可能是永久删除。</p>
+<h2>说明页本身</h2>
+<p>这些静态说明页不包含登录表单、分析脚本或广告。页面托管商仍可能按其服务政策记录访问请求。它们不提供实际网盘入口，也不接收 Google 的授权回调。</p>
+<h2>联系</h2>
+<p>维护者为 Totoro，可通过 <a href="https://github.com/0xTotoroX">GitHub 账号 0xTotoroX</a>联系。请勿在公开反馈中提交授权令牌、账号密码或个人文件内容。</p>
+<nav aria-label="相关说明"><a href="index.html">应用主页</a><a href="terms.html">使用条款</a></nav>
+</main></body>
+</html>

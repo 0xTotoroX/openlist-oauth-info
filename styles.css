@@ -1,0 +1,17 @@
+/*
+[INPUT]: 系统字体与浏览器布局能力。
+[OUTPUT]: 说明页统一排版，保持正文可读与窄屏留白。
+[POS]: OAuth 静态说明页的共享样式；无外部资源。
+[PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
+*/
+:root { color-scheme: light; font-family: system-ui, -apple-system, sans-serif; color: #252525; background: #fafaf8; }
+body { margin: 0; }
+main { max-width: 44rem; margin: 3.5rem auto; padding: 0 1.5rem; }
+h1 { font-size: 2rem; font-weight: 650; letter-spacing: -.02em; margin: 0 0 .5rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .65rem; font-weight: 620; }
+p { font-size: 1.05rem; line-height: 1.9; margin: .8rem 0; }
+.intro { color: #5a5a54; margin-top: 0; }
+a { color: #24583c; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid #24583c; outline-offset: 4px; }
+nav { display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: 1.05rem; margin: 1.5rem 0; }
+@media (max-width: 600px) { main { margin: 2rem auto; padding: 0 1.25rem; } h1 { font-size: 1.75rem; } }
