@@ -12,4 +12,13 @@
 
 不得加入真实网盘账号、令牌、客户端密钥、服务器地址、私有文件名或日志。修改页面后，检查链接与实际渲染；公开发布前确认用户授权。
 
-公开页只描述 OpenList Google Drive 客户端，不是同一项目其他软件的隐私政策。Google 项目发布状态仍作用于项目内全部 OAuth 客户端。
+根目录公开页只描述 OpenList Google Drive 客户端，不是同一项目其他软件的隐私政策。Google 项目发布状态仍作用于项目内全部 OAuth 客户端。
+
+## Grok Bot 工作区备份说明
+
+独立目录 `grokbot-sync/` 为 Grok Bot Workspace Sync 提供主页和隐私政策，沿用共享样式。应用只请求 `drive.file`，用于个人 rclone 工作区备份；不使用根目录的 OpenList 政策。
+
+- 拟发布主页：<https://0xtotorox.github.io/openlist-oauth-info/grokbot-sync/>
+- 拟发布隐私政策：<https://0xtotorox.github.io/openlist-oauth-info/grokbot-sync/privacy.html>
+
+公开发布前须确认用户授权；Google OAuth 凭据和文件内容不进入此仓库。

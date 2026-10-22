@@ -1,0 +1,34 @@
+<!--
+[INPUT]: 个人 rclone 备份的权限、凭据存储和撤销方式；../styles.css。
+[OUTPUT]: Grok Bot Workspace Sync 的独立隐私政策。
+[POS]: grokbot-sync 的数据处理说明，仅适用于本应用。
+[PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
+-->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 · Grok Bot Workspace Sync</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body><main>
+<h1>隐私政策</h1>
+<p class="intro">Grok Bot Workspace Sync · 更新于 2026 年 10 月 22 日</p>
+<p>本政策适用于 Totoro 自用的 Grok Bot Workspace Sync Google Drive 授权应用。</p>
+<h2>访问的数据与用途</h2>
+<p>应用使用 rclone 将维护者的云端工作区文件备份到本人 Google Drive。通过 <code>drive.file</code> 权限，程序可读取和管理本应用创建或用户明确选择授权的文件，包括文件名、目录、大小、修改时间、校验值和文件内容。程序不请求访问整个 Google Drive。</p>
+<p>这些数据仅用于上传备份、比对文件、保存更新和归档已移除的文件。工作区删除的文件会进入单独的归档目录，维护者可以另行恢复或清理。</p>
+<h2>存储与传输</h2>
+<p>客户端配置和授权令牌保存在维护者自己的 Mac、Grok Bot 云端运行环境及受保护的恢复备份中，配置文件限制为所属账号可读写。完成授权的配置通过文件拷贝传入云端运行环境，不写入公开说明页或聊天正文。Google 账号密码由 Google 登录页面处理，rclone 不保存该密码。</p>
+<p>备份文件保存在维护者的 Google Drive，云端工作区保留源文件。连接 Google API 使用 HTTPS。Google、云端运行环境及网络服务提供者按各自的服务政策处理传输和存储。诊断日志可能包含文件路径和同步状态，由维护者自行保护。</p>
+<p>同步程序不出售 Google 用户数据，不将其用于广告或训练人工智能模型。对 Google API 数据的使用遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>，包括其中的 Limited Use 要求。</p>
+<h2>保留、撤销与删除</h2>
+<p>备份、归档文件、令牌及恢复副本会保留至维护者主动清理。可在 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接页面</a>撤销本应用的访问，并停止同步程序。</p>
+<p>撤销授权不会自动删除工作区、Google Drive 备份或本地与云端配置。维护者可以通过各自的文件管理工具删除这些数据，并按需清理恢复副本。删除源文件不会立即清除其归档副本。</p>
+<h2>说明页与联系</h2>
+<p>这些静态页面没有登录表单、分析脚本或广告，不接收 Google 授权回调，不存储工作区文件或授权令牌。GitHub Pages 仍可能按其服务政策记录网页访问请求。</p>
+<p>维护者：<a href="https://github.com/0xTotoroX">Totoro / 0xTotoroX</a>。请勿在公开反馈中提交令牌、密码或个人文件。</p>
+<nav aria-label="相关说明"><a href="index.html">应用主页</a></nav>
+</main></body>
+</html>
